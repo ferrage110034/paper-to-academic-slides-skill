@@ -1,0 +1,52 @@
+{
+  "_comment": "edit 模式：改编组织方给的起始稿。数组下标 = 起始稿的页序（从 0 起）。action 只能取 keep / edit / delete / insert-after。",
+  "slides": [
+    {
+      "action": "edit",
+      "title": "论文题目：一句主张式短句",
+      "bullets": ["作者 / 单位", "场合 / 日期"],
+      "speaker_notes": {"transition": "", "emphasis": "核心贡献。", "backup": ""}
+    },
+    {
+      "action": "edit",
+      "title": "研究问题与缺口",
+      "bullets": ["问题是什么", "为什么重要", "现有方法的缺口"],
+      "evidence": [
+        {"source": "第 1 节 / 第 1 页", "kind": "text",
+         "quote": "论文原句（逐字）", "numbers": []}
+      ],
+      "speaker_notes": {
+        "transition": "从背景到切入点。",
+        "emphasis": "最该被记住的缺口。",
+        "backup": "第 1 节。"
+      }
+    },
+    {
+      "action": "delete",
+      "_why": "这一页是起始稿自带的占位说明，与论文无关"
+    },
+    {
+      "action": "insert-after",
+      "type": "figure",
+      "title": "关键结果一",
+      "bullets": ["数值 + 单位", "对比基准"],
+      "figures": [
+        {"paper_id": "图 2b", "caption": "论文图题原文",
+         "image": "work/figs/图2b.png", "schematic": false}
+      ],
+      "evidence": [
+        {"source": "图 2b / 第 3.2 节 / 第 5 页", "kind": "figure",
+         "quote": "论文原句（逐字）", "numbers": ["3.2 kcal/mol"]}
+      ],
+      "speaker_notes": {
+        "transition": "上一页的缺口如何被这页填上。",
+        "emphasis": "本页最该记住的数字。",
+        "backup": "图 3 的补充数据。"
+      }
+    },
+    {
+      "action": "keep",
+      "_why": "起始稿这一页是致谢页，顺延即可"
+    }
+  ]
+}

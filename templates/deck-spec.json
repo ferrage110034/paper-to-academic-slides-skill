@@ -1,0 +1,93 @@
+{
+  "paper": "/input/paper.pdf",
+  "audience": "同行科研人员 / 组会",
+  "language": "zh",
+  "constraints": {
+    "time_min": 10,
+    "max_slides": 12,
+    "template": "/input/template.pptx",
+    "mode": "build"
+  },
+  "slides": [
+    {
+      "type": "title",
+      "title": "论文题目：一句主张式短句",
+      "bullets": ["作者 / 单位 / 场合 / 日期"],
+      "figures": [],
+      "speaker_notes": {"transition": "", "emphasis": "一句话点明核心贡献。", "backup": ""},
+      "evidence": []
+    },
+    {
+      "type": "content",
+      "title": "研究问题与缺口",
+      "bullets": ["问题是什么", "为什么重要", "现有方法的缺口（论文原句）"],
+      "figures": [],
+      "speaker_notes": {
+        "transition": "从背景过渡到本文切入点。",
+        "emphasis": "最想让听众记住的那个缺口。",
+        "backup": "被追问时引第 1 节。"
+      },
+      "evidence": [
+        {"source": "第 1 节 / 第 1 页", "kind": "text",
+         "quote": "论文原句（逐字，≤80 字）", "numbers": []}
+      ]
+    },
+    {
+      "type": "figure",
+      "title": "关键结果一（≤20 字）",
+      "bullets": ["数值 + 单位（逐字搬运）", "对比基准", "条件或限定"],
+      "figures": [
+        {"paper_id": "图 2b",
+         "caption": "论文图题原文",
+         "image": "work/figs/图2b.png",
+         "schematic": false}
+      ],
+      "speaker_notes": {
+        "transition": "证据页过渡：上一页的缺口如何被这页填上。",
+        "emphasis": "本页最该记住的那个数字，以及它为什么可信。",
+        "backup": "被追问时可引图 3 的补充数据。"
+      },
+      "evidence": [
+        {"source": "图 2b / 第 3.2 节 / 第 5 页",
+         "kind": "figure",
+         "quote": "论文原句（逐字）",
+         "numbers": ["3.2 kcal/mol"]}
+      ]
+    },
+    {
+      "type": "table",
+      "title": "三种条件对比",
+      "bullets": ["数据见下表"],
+      "table": [["条件", "E_a (kcal/mol)"], ["A", "3.2"], ["B", "5.1"]],
+      "speaker_notes": {"transition": "", "emphasis": "", "backup": ""},
+      "evidence": [
+        {"source": "表 1 / 第 6 页", "kind": "table",
+         "quote": "论文原句", "numbers": ["3.2", "5.1"]}
+      ]
+    },
+    {
+      "type": "content",
+      "title": "讨论与限制",
+      "bullets": ["适用条件", "主要假设", "未解决的问题"],
+      "figures": [],
+      "speaker_notes": {
+        "transition": "从结论回到边界。",
+        "emphasis": "最重要的那条限制。",
+        "backup": "论文讨论节原文。"
+      },
+      "evidence": [
+        {"source": "讨论节", "kind": "text", "quote": "论文原句", "numbers": []}
+      ]
+    },
+    {
+      "type": "conclusion",
+      "title": "三条结论",
+      "bullets": ["结论一", "结论二", "结论三"],
+      "figures": [],
+      "speaker_notes": {"transition": "收束。", "emphasis": "最想被记住的一条。", "backup": ""},
+      "evidence": [
+        {"source": "结论节", "kind": "text", "quote": "论文原句", "numbers": []}
+      ]
+    }
+  ]
+}

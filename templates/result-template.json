@@ -1,0 +1,33 @@
+{
+  "case_id": "（从 /input/case.json 复制，勿改）",
+  "status": "success | partial | failed",
+  "output_contract": {
+    "_note": "实际生成时由 scripts/publish.py 自动填充：递归映射 case.json 的 output_contract，缺字段会报错退出。不要手抄。"
+  },
+  "deliverables": {
+    "slides.pptx": {"path": "slides.pptx", "sha256": "…", "bytes": 0},
+    "slides.pdf": {"path": "slides.pdf", "sha256": "…", "bytes": 0},
+    "preview": {"path": "preview", "pages": 12, "files": ["page-01.png"]},
+    "evidence_map.md": {"path": "evidence_map.md", "sha256": "…", "bytes": 0}
+  },
+  "sources": {
+    "case": "/input/case.json",
+    "paper": "（论文文件路径）",
+    "template": "（模板或起始稿路径，无则 null）",
+    "mode": "build | edit",
+    "tools": {
+      "renderer": "libreoffice | powerpoint-com | null",
+      "rendered": true,
+      "pptx_builder": "python-pptx 版本",
+      "pdf_text": "pypdf 版本",
+      "figure_render": "pymupdf 或 pdf2image 版本"
+    }
+  },
+  "uncertainty": [
+    "（哪页证据不足 / 哪个数字论文未提供 / 哪页是推断 / 哪张图裁图失败）"
+  ],
+  "change_log": [
+    "（publish.py 从 build_report.json 自动生成：清理起始稿、逐页 action、插图、表格等）"
+  ],
+  "limits": "（partial/failed 时写明卡在哪一层、缺什么工具；success 写 '无'）"
+}
