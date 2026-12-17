@@ -274,7 +274,7 @@ README.md                    使用说明、依赖、版本、限制、维护
 SUBMISSION.md                好任务 / 好作品 / 好效果
 ITERATIONS.md                本版相对 68.67 分那一版的逐项改动与实测
 GITHUB_URL.txt               GitHub 公开作品链接（首行，无 BOM）
-自评-v4.md                    按官方五维的可复核自评（不含 GitHub 加分）
+SELF_EVAL.md                    按官方五维的可复核自评（不含 GitHub 加分）
 references/method-notes.md   主线提取、失败模式、信息密度、创新边界
 references/comparison-protocol.md  公平对照协议（字段与判定）
 examples/minimal-call.md     最小调用示例（示意，非案例结果）
